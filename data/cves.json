@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T05:57:52.681599+00:00",
-  "total": 615,
+  "lastUpdated": "2026-12-08T17:40:11.441826+00:00",
+  "total": 628,
   "vulnerabilities": [
     {
       "id": "CVE-2025-2857",
@@ -63,6 +63,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-72979"
     },
     {
+      "id": "CVE-2024-40766",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2024-40766)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2024-08-23",
+      "cisaKev": true,
+      "description": "An improper access control vulnerability has been identified in the SonicWall SonicOS management access, potentially leading to unauthorized resource access and in specific conditions, causing the firewall to crash. This issue affects SonicWall Firewall Gen 5 and Gen 6 devices, as well as Gen 7 devices running SonicOS 7.0.1-5035 and older versions.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-40766"
+    },
+    {
       "id": "CVE-2024-21762",
       "platform": "Fortinet",
       "title": "FortiOS Vulnerability (CVE-2024-21762)",
@@ -85,6 +97,30 @@
       "cisaKev": true,
       "description": "An improper authentication vulnerability in SSL VPN in FortiOS 6.4.0, 6.2.0 to 6.2.3, 6.0.9 and below may result in a user being able to log in successfully without being prompted for the second factor of authentication (FortiToken) if they changed the case of their username.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-12812"
+    },
+    {
+      "id": "CVE-2021-20021",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2021-20021)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2021-04-09",
+      "cisaKev": true,
+      "description": "A vulnerability in the SonicWall Email Security version 10.0.9.x allows an attacker to create an administrative account by sending a crafted HTTP request to the remote host.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20021"
+    },
+    {
+      "id": "CVE-2021-20016",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2021-20016)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2021-02-04",
+      "cisaKev": true,
+      "description": "A SQL-Injection vulnerability in the SonicWall SSLVPN SMA100 product allows a remote unauthenticated attacker to perform SQL query to access username password and other session related information. This vulnerability impacts SMA100 build version 10.x.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20016"
     },
     {
       "id": "CVE-2021-26877",
@@ -147,6 +183,30 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-26897"
     },
     {
+      "id": "CVE-2025-37750",
+      "platform": "Windows Server",
+      "title": "Windows Server Vulnerability (CVE-2025-37750)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2025-05-01",
+      "cisaKev": false,
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: fix UAF in decryption with multichannel\n\nAfter commit f7025d861694 (\"smb: client: allocate crypto only for\nprimary server\") and commit b0abcd65ec54 (\"smb: client: fix UAF in\nasync decryption\"), the channels started reusing AEAD TFM from primary\nchannel to perform synchronous decryption, but that can't done as\nthere could be multiple cifsd threads (one per channel) simultaneously\naccessing it to perform decryption.\n\nThis fixes the following KASAN splat when running fstest generic/249\nwith 'vers=3.1.1,multichannel,max_channels=4,seal' against Windows\nServer 2022:\n\nBUG: KASAN: slab-use-after-free in gf128mul_4k_lle+0xba/0x110\nRead of size 8 at addr ffff8881046c18a0 by task cifsd/986\nCPU: 3 UID: 0 PID: 986 Comm: cifsd Not tainted 6.15.0-rc1 #1\nPREEMPT(voluntary)\nHardware name: QEMU Standard PC (Q35 + ICH9, 2009), BIOS 1.16.3-3.fc41\n04/01/2014\nCall Trace:\n <TASK>\n dump_stack_lvl+0x5d/0x80\n print_report+0x156/0x528\n ? gf128mul_4k_lle+0xba/0x110\n ? __virt_addr_valid+0x145/0x300\n ? __phys_addr+0x46/0x90\n ? gf128mul_4k_lle+0xba/0x110\n kasan_report+0xdf/0x1a0\n ? gf128mul_4k_lle+0xba/0x110\n gf128mul_4k_lle+0xba/0x110\n ghash_update+0x189/0x210\n shash_ahash_update+0x295/0x370\n ? __pfx_shash_ahash_update+0x10/0x10\n ? __pfx_shash_ahash_update+0x10/0x10\n ? __pfx_extract_iter_to_sg+0x10/0x10\n ? ___kmalloc_large_node+0x10e/0x180\n ? __asan_memset+0x23/0x50\n crypto_ahash_update+0x3c/0xc0\n gcm_hash_assoc_remain_continue+0x93/0xc0\n crypt_message+0xe09/0xec0 [cifs]\n ? __pfx_crypt_message+0x10/0x10 [cifs]\n ? _raw_spin_unlock+0x23/0x40\n ? __pfx_cifs_readv_from_socket+0x10/0x10 [cifs]\n decrypt_raw_data+0x229/0x380 [cifs]\n ? __pfx_decrypt_raw_data+0x10/0x10 [cifs]\n ? __pfx_cifs_read_iter_from_socket+0x10/0x10 [cifs]\n smb3_receive_transform+0x837/0xc80 [cifs]\n ? __pfx_smb3_receive_transform+0x10/0x10 [cifs]\n ? __pfx___might_resched+0x10/0x10\n ? __pfx_smb3_is_transform_hdr+0x10/0x10 [cifs]\n cifs_demultiplex_thread+0x692/0x1570 [cifs]\n ? __pfx_cifs_demultiplex_thread+0x10/0x10 [cifs]\n ? rcu_is_watching+0x20/0x50\n ? rcu_lockdep_current_cpu_online+0x62/0xb0\n ? find_held_lock+0x32/0x90\n ? kvm_sched_clock_read+0x11/0x20\n ? local_clock_noinstr+0xd/0xd0\n ? trace_irq_enable.constprop.0+0xa8/0xe0\n ? __pfx_cifs_demultiplex_thread+0x10/0x10 [cifs]\n kthread+0x1fe/0x380\n ? kthread+0x10f/0x380\n ? __pfx_kthread+0x10/0x10\n ? local_clock_noinstr+0xd/0xd0\n ? ret_from_fork+0x1b/0x60\n ? local_clock+0x15/0x30\n ? lock_release+0x29b/0x390\n ? rcu_is_watching+0x20/0x50\n ? __pfx_kthread+0x10/0x10\n ret_from_fork+0x31/0x60\n ? __pfx_kthread+0x10/0x10\n ret_from_fork_asm+0x1a/0x30\n </TASK>",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-37750"
+    },
+    {
+      "id": "CVE-2012-10030",
+      "platform": "Windows Server",
+      "title": "Windows Server Vulnerability (CVE-2012-10030)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2025-08-05",
+      "cisaKev": false,
+      "description": "FreeFloat FTP Server contains multiple critical design flaws that allow unauthenticated remote attackers to upload arbitrary files to sensitive system directories. The server accepts empty credentials, defaults user access to the root of the C:\\ drive, and imposes no restrictions on file type or destination path. These conditions enable attackers to upload executable payloads and .mof files to locations such as system32 and wbem\\mof, where Windows Management Instrumentation (WMI) automatically processes and executes them. This results in remote code execution with SYSTEM-level privileges, without requiring user interaction.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2012-10030"
+    },
+    {
       "id": "CVE-2023-29542",
       "platform": "Windows Desktop",
       "title": "Windows 11 Vulnerability (CVE-2023-29542)",
@@ -183,6 +243,30 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-25256"
     },
     {
+      "id": "CVE-2024-22394",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2024-22394)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2024-02-08",
+      "cisaKev": false,
+      "description": "An improper authentication vulnerability has been identified in SonicWall SonicOS SSL-VPN feature, which in specific conditions could allow a remote attacker to bypass authentication.\u00a0\n\nThis issue affects only firmware version SonicOS 7.1.1-7040.\n\n",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-22394"
+    },
+    {
+      "id": "CVE-2025-40604",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2025-40604)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2025-11-20",
+      "cisaKev": false,
+      "description": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures, allowing attackers with VMDK or datastore access to modify system files and gain persistent arbitrary code execution.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-40604"
+    },
+    {
       "id": "CVE-2025-55754",
       "platform": "Windows Desktop",
       "title": "Windows 11 Vulnerability (CVE-2025-55754)",
@@ -205,6 +289,54 @@
       "cisaKev": false,
       "description": "A improper neutralization of formula elements in a csv file vulnerability in Fortinet FortiClientEMS 7.2.0 through 7.2.2, FortiClientEMS 7.0.0 through 7.0.10, FortiClientEMS 6.4 all versions, FortiClientEMS 06.02 all versions, FortiClientEMS 6.2 all versions, FortiClientEMS 06.00 all versions, FortiClientEMS 6.0 all versions allows attacker to execute unauthorized code or commands via specially crafted packets.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-47534"
+    },
+    {
+      "id": "CVE-2026-78327",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-78327)",
+      "score": 9.1,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2026-09-04",
+      "cisaKev": false,
+      "description": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability in the SonicWall Network Security Manager (NSM) On-Prem Management interface allows an authenticated attacker with SuperAdmin privileges to inject arbitrary commands that are executed on the underlying host, resulting in remote code execution.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-78327"
+    },
+    {
+      "id": "CVE-2026-78328",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-78328)",
+      "score": 9.1,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2026-09-04",
+      "cisaKev": false,
+      "description": "A missing authorization vulnerability in the SonicWall Network Security Manager (NSM) On-Prem Management interface allows a lower-privileged Admin user to escalate privileges to SuperAdmin.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-78328"
+    },
+    {
+      "id": "CVE-2026-81939",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-81939)",
+      "score": 9.1,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2026-09-04",
+      "cisaKev": false,
+      "description": "A Zip Slip vulnerability in the SonicWall Network Security Manager (NSM) On-Prem file upload and archive processing functionality allows an attacker to extract files outside the intended destination directory using a specially crafted archive.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-81939"
+    },
+    {
+      "id": "CVE-2026-109593",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-109593)",
+      "score": 9.1,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2026-11-03",
+      "cisaKev": false,
+      "description": "An unauthenticated attacker with network access to the SonicWall GMS 9.5.2 and earlier versions may be able to read internal GMS files, potentially exposing sensitive information.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-109593"
     },
     {
       "id": "CVE-2017-0145",
@@ -255,66 +387,6 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2018-8256"
     },
     {
-      "id": "CVE-2021-33780",
-      "platform": "Windows Server",
-      "title": "Windows Server Vulnerability (CVE-2021-33780)",
-      "score": 8.8,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-07-14",
-      "cisaKev": false,
-      "description": "Windows DNS Server Remote Code Execution Vulnerability",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-33780"
-    },
-    {
-      "id": "CVE-2021-34494",
-      "platform": "Windows Server",
-      "title": "Windows Server Vulnerability (CVE-2021-34494)",
-      "score": 8.8,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-07-14",
-      "cisaKev": false,
-      "description": "Windows DNS Server Remote Code Execution Vulnerability",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-34494"
-    },
-    {
-      "id": "CVE-2021-34525",
-      "platform": "Windows Server",
-      "title": "Windows Server Vulnerability (CVE-2021-34525)",
-      "score": 8.8,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-07-14",
-      "cisaKev": false,
-      "description": "Windows DNS Server Remote Code Execution Vulnerability",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-34525"
-    },
-    {
-      "id": "CVE-2021-34442",
-      "platform": "Windows Server",
-      "title": "Windows Server Vulnerability (CVE-2021-34442)",
-      "score": 8.8,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-07-16",
-      "cisaKev": false,
-      "description": "Windows DNS Server Remote Code Execution Vulnerability",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-34442"
-    },
-    {
-      "id": "CVE-2025-1930",
-      "platform": "Windows Desktop",
-      "title": "Windows 11 Vulnerability (CVE-2025-1930)",
-      "score": 8.8,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2025-03-04",
-      "cisaKev": false,
-      "description": "On Windows, a compromised content process could use bad StreamData sent over AudioIPC to trigger a use-after-free in the Browser process. This could have led to a sandbox escape. This vulnerability was fixed in Firefox 136, Firefox ESR 115.21, Firefox ESR 128.8, Thunderbird 136, and Thunderbird 128.8.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-1930"
-    },
-    {
       "id": "CVE-2025-3928",
       "platform": "Windows Desktop",
       "title": "Windows 11 Vulnerability (CVE-2025-3928)",
@@ -327,16 +399,16 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-3928"
     },
     {
-      "id": "CVE-2021-34481",
+      "id": "CVE-2025-1930",
       "platform": "Windows Desktop",
-      "title": "Windows 10 Vulnerability (CVE-2021-34481)",
+      "title": "Windows 11 Vulnerability (CVE-2025-1930)",
       "score": 8.8,
       "severity": "HIGH",
       "vector": "NETWORK",
-      "published": "2021-07-16",
+      "published": "2025-03-04",
       "cisaKev": false,
-      "description": "A remote code execution vulnerability exists when the Windows Print Spooler service improperly performs privileged file operations. An attacker who successfully exploited this vulnerability could run arbitrary code with SYSTEM privileges. An attacker could then install programs; view, change, or delete data; or create new accounts with full user rights.\nUPDATE August 10, 2021: Microsoft has completed the investigation and has released security updates to address this vulnerability. Please see the Security Updates table for the applicable update for your system. We recommend that you install these updates immediately. This security update changes the Point and Print default behavior; please see KB5005652.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-34481"
+      "description": "On Windows, a compromised content process could use bad StreamData sent over AudioIPC to trigger a use-after-free in the Browser process. This could have led to a sandbox escape. This vulnerability was fixed in Firefox 136, Firefox ESR 115.21, Firefox ESR 128.8, Thunderbird 136, and Thunderbird 128.8.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-1930"
     },
     {
       "id": "CVE-2019-5589",
@@ -375,6 +447,42 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-29181"
     },
     {
+      "id": "CVE-2024-29014",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2024-29014)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-07-18",
+      "cisaKev": false,
+      "description": "Vulnerability in SonicWall SMA100 NetExtender Windows (32 and 64-bit) client 10.2.339 and earlier versions allows an attacker to arbitrary code execution when processing an EPC Client update.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-29014"
+    },
+    {
+      "id": "CVE-2026-66152",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-66152)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-08-25",
+      "cisaKev": false,
+      "description": "A Path traversal vulnerability in the SonicWall NetExtender Linux client file extractor component allows an attacker to write arbitrary file as root.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-66152"
+    },
+    {
+      "id": "CVE-2026-96540",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-96540)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-10-14",
+      "cisaKev": false,
+      "description": "An improper access control vulnerability has been identified in the SonicWall Network Security Manager (NSM) on-prem in export settings, potentially allowing a remote authenticated attacker to obtain sensitive information. This may allow the attacker to escalate privileges to an administrator or to intercept communications of other users of the NSM instance.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-96540"
+    },
+    {
       "id": "CVE-2015-2546",
       "platform": "Windows Desktop",
       "title": "Windows 10 Vulnerability (CVE-2015-2546)",
@@ -411,6 +519,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2018-12216"
     },
     {
+      "id": "CVE-2023-2110",
+      "platform": "Windows Server",
+      "title": "Windows Server Vulnerability (CVE-2023-2110)",
+      "score": 8.2,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2023-08-19",
+      "cisaKev": false,
+      "description": "Improper path handling in Obsidian desktop before 1.2.8 on Windows, Linux and macOS allows a crafted webpage to access local files and exfiltrate them to remote web servers via \"app://local/<absolute-path>\". This vulnerability can be exploited if a user opens a malicious markdown file in Obsidian, or copies text from a malicious webpage and paste it into Obsidian.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-2110"
+    },
+    {
       "id": "CVE-2018-12220",
       "platform": "Windows Desktop",
       "title": "Windows 10 Vulnerability (CVE-2018-12220)",
@@ -433,18 +553,6 @@
       "cisaKev": false,
       "description": "A relative path traversal vulnerability [CWE-23] vulnerability in Fortinet FortiOS 7.2.0 through 7.2.3, FortiOS 7.0.0 through 7.0.8, FortiOS 6.4.0 through 6.4.11, FortiOS 6.2.0 through 6.2.12, FortiProxy 7.2.0 through 7.2.1, FortiProxy 7.0.0 through 7.0.7, FortiProxy 2.0.0 through 2.0.11, FortiProxy 1.2 all versions, FortiProxy 01.02 all versions, FortiProxy 1.1 all versions, FortiProxy 01.01 all versions allows privileged VDOM administrators to escalate their privileges to super admin of the box via crafted CLI requests.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-42476"
-    },
-    {
-      "id": "CVE-2025-58325",
-      "platform": "Fortinet",
-      "title": "FortiOS Vulnerability (CVE-2025-58325)",
-      "score": 8.2,
-      "severity": "HIGH",
-      "vector": "LOCAL",
-      "published": "2025-10-14",
-      "cisaKev": false,
-      "description": "An Incorrect Provision of Specified Functionality vulnerability [CWE-684] in FortiOS 7.6.0, 7.4.0 through 7.4.5, 7.2.5 through 7.2.10, 7.0.0 through 7.0.15, 6.4 all versions may allow a local authenticated attacker to execute system commands via crafted CLI commands.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-58325"
     },
     {
       "id": "CVE-2023-25734",
@@ -2329,18 +2437,6 @@
       "cisaKev": true,
       "description": "Microsoft Publisher contains a protection mechanism failure vulnerability that allows attacker to bypass Office macro policies used to block untrusted or malicious files.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-38226"
-    },
-    {
-      "id": "CVE-2024-40766",
-      "platform": "SonicWall",
-      "title": "SonicWall SonicOS Improper Access Control Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2024-09-09",
-      "cisaKev": true,
-      "description": "SonicWall SonicOS contains an improper access control vulnerability that could lead to unauthorized resource access and, under certain conditions, may cause the firewall to crash.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-40766"
     },
     {
       "id": "CVE-2021-31196",
@@ -6867,42 +6963,6 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-38648"
     },
     {
-      "id": "CVE-2021-20021",
-      "platform": "SonicWall",
-      "title": "SonicWall Email Security Improper Privilege Management Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "LOCAL",
-      "published": "2021-11-03",
-      "cisaKev": true,
-      "description": "SonicWall Email Security contains an improper privilege management vulnerability that allows an attacker to create an administrative account by sending a crafted HTTP request to the remote host. This vulnerability has known usage in a SonicWall Email Security exploit chain along with CVE-2021-20022 and CVE-2021-20023 to achieve privilege escalation.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20021"
-    },
-    {
-      "id": "CVE-2019-7481",
-      "platform": "SonicWall",
-      "title": "SonicWall SMA100 SQL Injection Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-11-03",
-      "cisaKev": true,
-      "description": "SonicWall SMA100 contains a SQL injection vulnerability allowing an unauthenticated user to gain read-only access to unauthorized resources.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2019-7481"
-    },
-    {
-      "id": "CVE-2021-20022",
-      "platform": "SonicWall",
-      "title": "SonicWall Email Security Unrestricted Upload of File Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "LOCAL",
-      "published": "2021-11-03",
-      "cisaKev": true,
-      "description": "SonicWall Email Security contains an unrestricted upload of file with dangerous type vulnerability that allows a post-authenticated attacker to upload a file to the remote host. This vulnerability has known usage in a SonicWall Email Security exploit chain along with CVE-2021-20021 and CVE-2021-20023 to achieve privilege escalation.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20022"
-    },
-    {
       "id": "CVE-2021-20023",
       "platform": "SonicWall",
       "title": "SonicWall Email Security Path Traversal Vulnerability",
@@ -6913,42 +6973,6 @@
       "cisaKev": true,
       "description": "SonicWall Email Security contains a path traversal vulnerability that allows a post-authenticated attacker to read files on the remote host. This vulnerability has known usage in a SonicWall Email Security exploit chain along with CVE-2021-20021 and CVE-2021-20022 to achieve privilege escalation.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20023"
-    },
-    {
-      "id": "CVE-2021-20016",
-      "platform": "SonicWall",
-      "title": "SonicWall SSLVPN SMA100 SQL Injection Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-11-03",
-      "cisaKev": true,
-      "description": "SonicWall SSLVPN SMA100 contains a SQL injection vulnerability that allows remote exploitation for credential access by an unauthenticated attacker.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20016"
-    },
-    {
-      "id": "CVE-2021-33746",
-      "platform": "Windows Server",
-      "title": "Windows Server Vulnerability (CVE-2021-33746)",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-07-14",
-      "cisaKev": false,
-      "description": "Windows DNS Server Remote Code Execution Vulnerability",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-33746"
-    },
-    {
-      "id": "CVE-2021-33754",
-      "platform": "Windows Server",
-      "title": "Windows Server Vulnerability (CVE-2021-33754)",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-07-14",
-      "cisaKev": false,
-      "description": "Windows DNS Server Remote Code Execution Vulnerability",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-33754"
     },
     {
       "id": "CVE-2026-81963",
@@ -7071,6 +7095,42 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-26887"
     },
     {
+      "id": "CVE-2023-4807",
+      "platform": "Windows Server",
+      "title": "Windows Server Vulnerability (CVE-2023-4807)",
+      "score": 7.8,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2023-09-08",
+      "cisaKev": false,
+      "description": "Issue summary: The POLY1305 MAC (message authentication code) implementation\ncontains a bug that might corrupt the internal state of applications on the\nWindows 64 platform when running on newer X86_64 processors supporting the\nAVX512-IFMA instructions.\n\nImpact summary: If in an application that uses the OpenSSL library an attacker\ncan influence whether the POLY1305 MAC algorithm is used, the application\nstate might be corrupted with various application dependent consequences.\n\nThe POLY1305 MAC (message authentication code) implementation in OpenSSL does\nnot save the contents of non-volatile XMM registers on Windows 64 platform\nwhen calculating the MAC of data larger than 64 bytes. Before returning to\nthe caller all the XMM registers are set to zero rather than restoring their\nprevious content. The vulnerable code is used only on newer x86_64 processors\nsupporting the AVX512-IFMA instructions.\n\nThe consequences of this kind of internal application state corruption can\nbe various - from no consequences, if the calling application does not\ndepend on the contents of non-volatile XMM registers at all, to the worst\nconsequences, where the attacker could get complete control of the application\nprocess. However given the contents of the registers are just zeroized so\nthe attacker cannot put arbitrary values inside, the most likely consequence,\nif any, would be an incorrect result of some application dependent\ncalculations or a crash leading to a denial of service.\n\nThe POLY1305 MAC algorithm is most frequently used as part of the\nCHACHA20-POLY1305 AEAD (authenticated encryption with associated data)\nalgorithm. The most common usage of this AEAD cipher is with TLS protocol\nversions 1.2 and 1.3 and a malicious client can influence whether this AEAD\ncipher is used by the server. This implies that server applications using\nOpenSSL can be potentially impacted. However we are currently not aware of\nany concrete application that would be affected by this issue therefore we\nconsider this a Low severity security issue.\n\nAs a workaround the AVX512-IFMA instructions support can be disabled at\nruntime by setting the environment variable OPENSSL_ia32cap:\n\n   OPENSSL_ia32cap=:~0x200000\n\nThe FIPS provider is not affected by this issue.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-4807"
+    },
+    {
+      "id": "CVE-2024-26230",
+      "platform": "Windows Server",
+      "title": "Windows Server Vulnerability (CVE-2024-26230)",
+      "score": 7.8,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2024-04-09",
+      "cisaKev": false,
+      "description": "Windows Telephony Server Elevation of Privilege Vulnerability",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-26230"
+    },
+    {
+      "id": "CVE-2023-52751",
+      "platform": "Windows Server",
+      "title": "Windows Server Vulnerability (CVE-2023-52751)",
+      "score": 7.8,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2024-05-21",
+      "cisaKev": false,
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: fix use-after-free in smb2_query_info_compound()\n\nThe following UAF was triggered when running fstests generic/072 with\nKASAN enabled against Windows Server 2022 and mount options\n'multichannel,max_channels=2,vers=3.1.1,mfsymlinks,noperm'\n\n  BUG: KASAN: slab-use-after-free in smb2_query_info_compound+0x423/0x6d0 [cifs]\n  Read of size 8 at addr ffff888014941048 by task xfs_io/27534\n\n  CPU: 0 PID: 27534 Comm: xfs_io Not tainted 6.6.0-rc7 #1\n  Hardware name: QEMU Standard PC (Q35 + ICH9, 2009), BIOS\n  rel-1.16.2-3-gd478f380-rebuilt.opensuse.org 04/01/2014\n  Call Trace:\n   dump_stack_lvl+0x4a/0x80\n   print_report+0xcf/0x650\n   ? srso_alias_return_thunk+0x5/0x7f\n   ? srso_alias_return_thunk+0x5/0x7f\n   ? __phys_addr+0x46/0x90\n   kasan_report+0xda/0x110\n   ? smb2_query_info_compound+0x423/0x6d0 [cifs]\n   ? smb2_query_info_compound+0x423/0x6d0 [cifs]\n   smb2_query_info_compound+0x423/0x6d0 [cifs]\n   ? __pfx_smb2_query_info_compound+0x10/0x10 [cifs]\n   ? srso_alias_return_thunk+0x5/0x7f\n   ? __stack_depot_save+0x39/0x480\n   ? kasan_save_stack+0x33/0x60\n   ? kasan_set_track+0x25/0x30\n   ? ____kasan_slab_free+0x126/0x170\n   smb2_queryfs+0xc2/0x2c0 [cifs]\n   ? __pfx_smb2_queryfs+0x10/0x10 [cifs]\n   ? __pfx___lock_acquire+0x10/0x10\n   smb311_queryfs+0x210/0x220 [cifs]\n   ? __pfx_smb311_queryfs+0x10/0x10 [cifs]\n   ? srso_alias_return_thunk+0x5/0x7f\n   ? __lock_acquire+0x480/0x26c0\n   ? lock_release+0x1ed/0x640\n   ? srso_alias_return_thunk+0x5/0x7f\n   ? do_raw_spin_unlock+0x9b/0x100\n   cifs_statfs+0x18c/0x4b0 [cifs]\n   statfs_by_dentry+0x9b/0xf0\n   fd_statfs+0x4e/0xb0\n   __do_sys_fstatfs+0x7f/0xe0\n   ? __pfx___do_sys_fstatfs+0x10/0x10\n   ? srso_alias_return_thunk+0x5/0x7f\n   ? lockdep_hardirqs_on_prepare+0x136/0x200\n   ? srso_alias_return_thunk+0x5/0x7f\n   do_syscall_64+0x3f/0x90\n   entry_SYSCALL_64_after_hwframe+0x6e/0xd8\n\n  Allocated by task 27534:\n   kasan_save_stack+0x33/0x60\n   kasan_set_track+0x25/0x30\n   __kasan_kmalloc+0x8f/0xa0\n   open_cached_dir+0x71b/0x1240 [cifs]\n   smb2_query_info_compound+0x5c3/0x6d0 [cifs]\n   smb2_queryfs+0xc2/0x2c0 [cifs]\n   smb311_queryfs+0x210/0x220 [cifs]\n   cifs_statfs+0x18c/0x4b0 [cifs]\n   statfs_by_dentry+0x9b/0xf0\n   fd_statfs+0x4e/0xb0\n   __do_sys_fstatfs+0x7f/0xe0\n   do_syscall_64+0x3f/0x90\n   entry_SYSCALL_64_after_hwframe+0x6e/0xd8\n\n  Freed by task 27534:\n   kasan_save_stack+0x33/0x60\n   kasan_set_track+0x25/0x30\n   kasan_save_free_info+0x2b/0x50\n   ____kasan_slab_free+0x126/0x170\n   slab_free_freelist_hook+0xd0/0x1e0\n   __kmem_cache_free+0x9d/0x1b0\n   open_cached_dir+0xff5/0x1240 [cifs]\n   smb2_query_info_compound+0x5c3/0x6d0 [cifs]\n   smb2_queryfs+0xc2/0x2c0 [cifs]\n\nThis is a race between open_cached_dir() and cached_dir_lease_break()\nwhere the cache entry for the open directory handle receives a lease\nbreak while creating it.  And before returning from open_cached_dir(),\nwe put the last reference of the new @cfid because of\n!@cfid->has_lease.\n\nBesides the UAF, while running xfstests a lot of missed lease breaks\nhave been noticed in tests that run several concurrent statfs(2) calls\non those cached fids\n\n  CIFS: VFS: \\\\w22-root1.gandalf.test No task to wake, unknown frame...\n  CIFS: VFS: \\\\w22-root1.gandalf.test Cmd: 18 Err: 0x0 Flags: 0x1...\n  CIFS: VFS: \\\\w22-root1.gandalf.test smb buf 00000000715bfe83 len 108\n  CIFS: VFS: Dump pending requests:\n  CIFS: VFS: \\\\w22-root1.gandalf.test No task to wake, unknown frame...\n  CIFS: VFS: \\\\w22-root1.gandalf.test Cmd: 18 Err: 0x0 Flags: 0x1...\n  CIFS: VFS: \\\\w22-root1.gandalf.test smb buf 000000005aa7316e len 108\n  ...\n\nTo fix both, in open_cached_dir() ensure that @cfid->has_lease is set\nright before sending out compounded request so that any potential\nlease break will be get processed by demultiplex thread while we're\nstill caching @cfid.  And, if open failed for some reason, re-check\n@cfid->has_lease to decide whether or not put lease reference.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-52751"
+    },
+    {
       "id": "CVE-2018-12221",
       "platform": "Windows Desktop",
       "title": "Windows 10 Vulnerability (CVE-2018-12221)",
@@ -7081,6 +7141,30 @@
       "cisaKev": false,
       "description": "Insufficient input validation in Kernel Mode Driver in Intel(R) Graphics Driver for Windows* before versions 10.18.x.5059 (aka 15.33.x.5059), 10.18.x.5057 (aka 15.36.x.5057), 20.19.x.5063 (aka 15.40.x.5063) 21.20.x.5064 (aka 15.45.x.5064) and 24.20.100.6373 potentially enables an unprivileged user to cause an integer overflow via local access.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2018-12221"
+    },
+    {
+      "id": "CVE-2026-66149",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-66149)",
+      "score": 7.8,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2026-08-11",
+      "cisaKev": false,
+      "description": "Improper Control of Generation of Code ('Code Injection') Vulnerability in the SonicWall Email Security appliance allows an authenticated attacker with access to the SonicWall Email Security restricted CLI can inject arbitrary OS commands that execute as root via netmask.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-66149"
+    },
+    {
+      "id": "CVE-2026-66150",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-66150)",
+      "score": 7.8,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2026-08-11",
+      "cisaKev": false,
+      "description": "Improper Control of Generation of Code ('Code Injection') Vulnerability in the SonicWall Email Security appliance allows an authenticated attacker with access to the SonicWall Email Security restricted CLI can inject arbitrary OS commands that execute as root via SNMP.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-66150"
     },
     {
       "id": "CVE-2025-69217",
@@ -7119,6 +7203,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2018-8174"
     },
     {
+      "id": "CVE-2019-7481",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2019-7481)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2019-12-17",
+      "cisaKev": true,
+      "description": "Vulnerability in SonicWall SMA100 allow unauthenticated user to gain read-only access to unauthorized resources. This vulnerablity impacted SMA100 version 9.0.0.3 and earlier.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2019-7481"
+    },
+    {
       "id": "CVE-2020-0909",
       "platform": "Windows Server",
       "title": "Windows Server Vulnerability (CVE-2020-0909)",
@@ -7155,9 +7251,33 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-27063"
     },
     {
+      "id": "CVE-2024-24749",
+      "platform": "Windows Server",
+      "title": "Windows Server Vulnerability (CVE-2024-24749)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-07-01",
+      "cisaKev": false,
+      "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.23.5 and 2.24.3, if GeoServer is deployed in the Windows operating system using an Apache Tomcat web application server, it is possible to bypass existing input validation in the GeoWebCache ByteStreamController class and read arbitrary classpath resources with specific file name extensions. If GeoServer is also deployed as a web archive using the data directory embedded in the `geoserver.war` file (rather than an external data directory), it will likely be possible to read specific resources to gain administrator privileges. However, it is very unlikely that production environments will be using the embedded data directory since, depending on how GeoServer is deployed, it will be erased and re-installed (which would also reset to the default password) either every time the server restarts or every time a new GeoServer WAR is installed and is therefore difficult to maintain. An external data directory will always be used if GeoServer is running in standalone mode (via an installer or a binary). Versions 2.23.5 and 2.24.3 contain a patch for the issue. Some workarounds are available. One may change from a Windows environment to a Linux environment; or change from Apache Tomcat to Jetty application server. One may also disable anonymous access to the embeded GeoWebCache administration and status pages.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-24749"
+    },
+    {
+      "id": "CVE-2024-38472",
+      "platform": "Windows Server",
+      "title": "Windows Server Vulnerability (CVE-2024-38472)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-07-01",
+      "cisaKev": false,
+      "description": "SSRF in Apache HTTP Server on Windows allows to potentially leak NTLM hashes to a malicious server via SSRF and\u00a0malicious requests or content \nUsers are recommended to upgrade to version 2.4.60 which fixes this issue.\u00a0 Note: Existing configurations that access UNC paths will have to configure new directive \"UNCList\" to allow access during request processing.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-38472"
+    },
+    {
       "id": "CVE-2023-32214",
       "platform": "Windows Desktop",
-      "title": "Windows 11 Vulnerability (CVE-2023-32214)",
+      "title": "Windows 10 Vulnerability (CVE-2023-32214)",
       "score": 7.5,
       "severity": "HIGH",
       "vector": "NETWORK",
@@ -7251,42 +7371,6 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-25253"
     },
     {
-      "id": "CVE-2025-57740",
-      "platform": "Fortinet",
-      "title": "FortiOS Vulnerability (CVE-2025-57740)",
-      "score": 7.5,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2025-10-14",
-      "cisaKev": false,
-      "description": "An Heap-based Buffer Overflow vulnerability [CWE-122] in FortiOS version 7.6.2 and below, version 7.4.7 and below, version 7.2.10 and below, 7.0 all versions, 6.4 all versions; FortiPAM version 1.5.0, version 1.4.2 and below, 1.3 all versions, 1.2 all versions, 1.1 all versions, 1.0 all versions and FortiProxy version 7.6.2 and below, version 7.4.3 and below, 7.2 all versions, 7.0 all versions RDP bookmark connection may allow an authenticated user to execute unauthorized code via crafted requests.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-57740"
-    },
-    {
-      "id": "CVE-2025-53843",
-      "platform": "Fortinet",
-      "title": "FortiOS Vulnerability (CVE-2025-53843)",
-      "score": 7.5,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2025-11-18",
-      "cisaKev": false,
-      "description": "A stack-based buffer overflow vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions allows attacker to execute unauthorized code or commands via specially crafted packets",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-53843"
-    },
-    {
-      "id": "CVE-2025-58413",
-      "platform": "Fortinet",
-      "title": "FortiOS Vulnerability (CVE-2025-58413)",
-      "score": 7.5,
-      "severity": "HIGH",
-      "vector": "ADJACENT_NETWORK",
-      "published": "2025-11-18",
-      "cisaKev": false,
-      "description": "A stack-based buffer overflow vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions, FortiOS 6.2 all versions, FortiOS 6.0 all versions, FortiSASE 25.3.b allows attacker to execute unauthorized code or commands via specially crafted packets",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-58413"
-    },
-    {
       "id": "CVE-2021-27070",
       "platform": "Windows Desktop",
       "title": "Windows 10 Vulnerability (CVE-2021-27070)",
@@ -7299,18 +7383,6 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-27070"
     },
     {
-      "id": "CVE-2021-36945",
-      "platform": "Windows Desktop",
-      "title": "Windows 10 Vulnerability (CVE-2021-36945)",
-      "score": 7.3,
-      "severity": "HIGH",
-      "vector": "LOCAL",
-      "published": "2021-08-12",
-      "cisaKev": false,
-      "description": "Windows 10 Update Assistant Elevation of Privilege Vulnerability",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-36945"
-    },
-    {
       "id": "CVE-2020-9290",
       "platform": "Fortinet",
       "title": "Fortinet Vulnerability (CVE-2020-9290)",
@@ -7321,6 +7393,18 @@
       "cisaKev": false,
       "description": "A untrusted search path vulnerability in Fortinet  may allow attacker to execute unauthorized code or commands via network exploitable",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-9290"
+    },
+    {
+      "id": "CVE-2021-20022",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2021-20022)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2021-04-09",
+      "cisaKev": true,
+      "description": "SonicWall Email Security version 10.0.9.x contains a vulnerability that allows a post-authenticated attacker to upload an arbitrary file to the remote host.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20022"
     },
     {
       "id": "CVE-2025-31104",
@@ -7359,6 +7443,66 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-50571"
     },
     {
+      "id": "CVE-2025-53744",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2025-53744)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-08-12",
+      "cisaKev": false,
+      "description": "An incorrect privilege assignment vulnerability [CWE-266] in FortiOS Security Fabric version 7.6.0 through 7.6.2, 7.4.0 through 7.4.7, 7.2 all versions, 7.0 all versions, 6.4 all versions, may allow a remote authenticated attacker with high privileges to escalate their privileges to super-admin via registering the device to a malicious FortiManager.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-53744"
+    },
+    {
+      "id": "CVE-2026-4112",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-4112)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-04-09",
+      "cisaKev": false,
+      "description": "Improper neutralization of special elements used in an SQL command (\u201cSQL Injection\u201d) in SonicWall SMA1000 series appliances allows a remote authenticated attacker with read-only administrator privileges to escalate privileges to primary administrator.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-4112"
+    },
+    {
+      "id": "CVE-2026-4113",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-4113)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-04-09",
+      "cisaKev": false,
+      "description": "An observable response discrepancy vulnerability in the SonicWall SMA1000 series appliances allows a remote attacker to enumerate SSL VPN user credentials.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-4113"
+    },
+    {
+      "id": "CVE-2026-4116",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-4116)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-04-09",
+      "cisaKev": false,
+      "description": "Improper handling of Unicode encoding in SonicWall SMA1000 series appliances allows a remote authenticated SSLVPN user to bypass Workplace/Connect Tunnel TOTP authentication.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-4116"
+    },
+    {
+      "id": "CVE-2026-100232",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-100232)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-10-14",
+      "cisaKev": false,
+      "description": "Post-authentication Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability has been identified in the SonicWall Network Security Manager (NSM) on-prem which in specific conditions could potentially enable a remote authenticated attacker to execute arbitrary OS commands, resulting in remote code execution.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-100232"
+    },
+    {
       "id": "CVE-2018-8120",
       "platform": "Windows Server",
       "title": "Windows Server Vulnerability (CVE-2018-8120)",
@@ -7381,6 +7525,18 @@
       "cisaKev": false,
       "description": "A potential insufficient access control vulnerability was reported in the Lenovo Dispatcher 3.0 and Dispatcher 3.1 drivers used by some Lenovo consumer notebooks that could allow an authenticated local user to execute code with elevated privileges. The Lenovo Dispatcher 3.2 driver is not affected. This vulnerability does not affect systems when the Windows feature Core Isolation Memory Integrity is enabled. Lenovo systems preloaded with Windows 11 have this feature enabled by default.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-8061"
+    },
+    {
+      "id": "CVE-2026-66153",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-66153)",
+      "score": 7.0,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2026-08-25",
+      "cisaKev": false,
+      "description": "The NEService auto-upgrade process insecurely handles temporary files in SonicWall NetExtender Linux client which allows an attacker to manipulate file paths.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-66153"
     }
   ]
 }
