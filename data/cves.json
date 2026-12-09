@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T17:40:11.441826+00:00",
-  "total": 628,
+  "lastUpdated": "2026-12-09T03:05:18.589977+00:00",
+  "total": 631,
   "vulnerabilities": [
     {
       "id": "CVE-2025-2857",
@@ -209,7 +209,7 @@
     {
       "id": "CVE-2023-29542",
       "platform": "Windows Desktop",
-      "title": "Windows 11 Vulnerability (CVE-2023-29542)",
+      "title": "Windows 10 Vulnerability (CVE-2023-29542)",
       "score": 9.8,
       "severity": "CRITICAL",
       "vector": "NETWORK",
@@ -363,18 +363,6 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2017-0144"
     },
     {
-      "id": "CVE-2021-34527",
-      "platform": "Windows Desktop",
-      "title": "Windows 10 Vulnerability (CVE-2021-34527)",
-      "score": 8.8,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-07-02",
-      "cisaKev": true,
-      "description": "A remote code execution vulnerability exists when the Windows Print Spooler service improperly performs privileged file operations. An attacker who successfully exploited this vulnerability could run arbitrary code with SYSTEM privileges. An attacker could then install programs; view, change, or delete data; or create new accounts with full user rights.\nUPDATE July 7, 2021: The security update for Windows Server 2012, Windows Server 2016 and Windows 10, Version 1607 have been released. Please see the Security Updates table for the applicable update for your system. We recommend that you install these updates immediately. If you are unable to install these updates, see the FAQ and Workaround sections in this CVE for information on how to help protect your system from this vulnerability.\nIn addition to installing the updates, in order to secure your system, you must confirm that the following registry settings are set to 0 (zero) or are not defined (Note: These registry keys do not exist by default, and therefore are already at the secure setting.), also that your Group Policy setting are correct (see FAQ):\n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\Printers\\PointAndPrint\nNoWarningNoElevationOnInstall = 0 (DWORD) or not defined (default setting)\nUpdatePromptSettings = 0 (DWORD) or not defined (default setting)\n\nHaving NoWarningNoElevationOnInstall set to 1 makes your system vulnerable by design.\nUPDATE July 6, 2021: Microsoft has completed the investigation and has released security updates to address this vulnerability. Please see the Security Updates table for the applicable update for your system. We recommend that you install these updates immediately. If you are unable to install these updates, see the FAQ and Workaround sections in this CVE for information on how to help protect your system from this vulnerability. See also KB5005010: Restricting installation of new printer drivers after applying the July 6, 2021 updates.\nNote that the security updates released on and after July 6, 2021 contain protections for CVE-2021-1675 and the additional remote code execution exploit in the Windows Print Spooler service known as \u201cPrintNightmare\u201d, documented in CVE-2021-34527.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-34527"
-    },
-    {
       "id": "CVE-2018-8256",
       "platform": "Windows Desktop",
       "title": "Windows 10 Vulnerability (CVE-2018-8256)",
@@ -481,6 +469,18 @@
       "cisaKev": false,
       "description": "An improper access control vulnerability has been identified in the SonicWall Network Security Manager (NSM) on-prem in export settings, potentially allowing a remote authenticated attacker to obtain sensitive information. This may allow the attacker to escalate privileges to an administrator or to intercept communications of other users of the NSM instance.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-96540"
+    },
+    {
+      "id": "CVE-2026-126180",
+      "platform": "Fortinet",
+      "title": "FortiGate Vulnerability (CVE-2026-126180)",
+      "score": 8.4,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-11-11",
+      "cisaKev": false,
+      "description": "A improper neutralization of special elements used in a template engine vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager Cloud 8.0.0 through 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11 may allow a low privileged Device Manager admin to obtain super admin privilege on managed FortiGates via injecting malicious commands.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126180"
     },
     {
       "id": "CVE-2015-2546",
@@ -6411,6 +6411,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-1732"
     },
     {
+      "id": "CVE-2021-34527",
+      "platform": "Windows Desktop",
+      "title": "Microsoft Windows Print Spooler Remote Code Execution Vulnerability",
+      "score": 8.0,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2021-11-03",
+      "cisaKev": true,
+      "description": "Microsoft Windows Print Spooler contains an unspecified vulnerability due to the Windows Print Spooler service improperly performing privileged file operations. Successful exploitation allows an attacker to perform remote code execution with SYSTEM privileges. The vulnerability is also known under the moniker of PrintNightmare.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-34527"
+    },
+    {
       "id": "CVE-2021-31207",
       "platform": "Windows Server",
       "title": "Microsoft Exchange Server Security Feature Bypass Vulnerability",
@@ -6975,6 +6987,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20023"
     },
     {
+      "id": "CVE-2026-126181",
+      "platform": "Fortinet",
+      "title": "FortiGate Vulnerability (CVE-2026-126181)",
+      "score": 8.0,
+      "severity": "HIGH",
+      "vector": "ADJACENT_NETWORK",
+      "published": "2026-11-11",
+      "cisaKev": false,
+      "description": "A use of hard-coded credentials vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow an adjacent-network authenticated attacker with user permission to join the FGFM configuration-sync mesh of the affected FortiGate deployment via the default pre-shared key.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126181"
+    },
+    {
       "id": "CVE-2026-81963",
       "platform": "Windows Server",
       "title": "Windows Update Stack EoP Zero-Day",
@@ -7369,6 +7393,18 @@
       "cisaKev": false,
       "description": "An Improper Validation of Certificate with Host Mismatch vulnerability [CWE-297] in FortiProxy version 7.6.1 and below, version 7.4.8 and below, 7.2 all versions, 7.0 all versions and FortiOS version 7.6.2 and below, version 7.4.8 and below, 7.2 all versions, 7.0 all versions ZTNA proxy may allow an unauthenticated attacker in a man-in-the middle position to intercept and tamper with connections to the ZTNA proxy",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-25253"
+    },
+    {
+      "id": "CVE-2026-55841",
+      "platform": "Fortinet",
+      "title": "FortiGate Vulnerability (CVE-2026-55841)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-08-28",
+      "cisaKev": false,
+      "description": "Graylog is a free and open log management platform. Prior to Graylog Server versions 6.3.12, 7.0.7, and 7.1.2 and Graylog Forwarder version 7.3, the FortiGate key-value syslog parser in graylog2-server/src/main/java/org/graylog2/inputs/codecs/GLFortiGateSyslogEvent.java and graylog2-server/src/main/java/org/graylog2/inputs/codecs/SyslogCodec.java mishandles field-like text inside quoted values. GLFortiGateSyslogEvent.getFields() uses KV_PATTERN and QUOTED_KV_PATTERN, while SyslogCodec.parse() invokes the FortiGateSyslogEvent parser; crafted values containing = or backslash-escaped quotes can cause embedded keys such as srcip, dstip, date, time, and tz to remove or overwrite original top-level fields or produce an invalid message that Graylog discards. An unauthenticated network sender who can submit syslog messages can therefore manipulate security-log fields or evade logging to obscure malicious activity. This issue is fixed in Graylog Server versions 6.3.12, 7.0.7, and 7.1.2 and Graylog Forwarder version 7.3.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-55841"
     },
     {
       "id": "CVE-2021-27070",
