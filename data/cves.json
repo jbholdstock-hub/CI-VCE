@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T03:59:35.884832+00:00",
-  "total": 620,
+  "lastUpdated": "2026-12-17T12:08:09.606080+00:00",
+  "total": 623,
   "vulnerabilities": [
     {
       "id": "CVE-2025-2857",
@@ -277,6 +277,18 @@
       "cisaKev": false,
       "description": "A use of externally-controlled format string vulnerability in Fortinet FortiOS 7.2.0 through 7.2.4, FortiOS 7.0.0 through 7.0.11, FortiOS 6.4.0 through 6.4.12, FortiOS 6.2.0 through 6.2.14, FortiOS 6.0.0 through 6.0.16, FortiOS 5.6 all versions, FortiOS 5.4 all versions, FortiOS 5.2 all versions, FortiOS 5.0 all versions, FortiOS 4.3 all versions, FortiOS 4.2 all versions, FortiOS 4.1 all versions, FortiOS 4.0 all versions, FortiPAM 1.0 all versions, FortiProxy 7.2.0 through 7.2.4, FortiProxy 7.0.0 through 7.0.10, FortiProxy 2.0.0 through 2.0.12, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions allows attacker to execute unauthorized code or commands via specially crafted command.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-29181"
+    },
+    {
+      "id": "CVE-2026-126180",
+      "platform": "Fortinet",
+      "title": "FortiGate Vulnerability (CVE-2026-126180)",
+      "score": 8.4,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-11-11",
+      "cisaKev": false,
+      "description": "A improper neutralization of special elements used in a template engine vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager Cloud 8.0.0 through 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11 may allow a low privileged Device Manager admin to obtain super admin privilege on managed FortiGates via injecting malicious commands.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126180"
     },
     {
       "id": "CVE-2023-2110",
@@ -6987,6 +6999,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20016"
     },
     {
+      "id": "CVE-2026-126181",
+      "platform": "Fortinet",
+      "title": "FortiGate Vulnerability (CVE-2026-126181)",
+      "score": 8.0,
+      "severity": "HIGH",
+      "vector": "ADJACENT_NETWORK",
+      "published": "2026-11-11",
+      "cisaKev": false,
+      "description": "A use of hard-coded credentials vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow an adjacent-network authenticated attacker with user permission to join the FGFM configuration-sync mesh of the affected FortiGate deployment via the default pre-shared key.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126181"
+    },
+    {
       "id": "CVE-2026-81963",
       "platform": "Windows Server",
       "title": "Windows Update Stack EoP Zero-Day",
@@ -7357,6 +7381,18 @@
       "cisaKev": false,
       "description": "An Improper Validation of Certificate with Host Mismatch vulnerability [CWE-297] in FortiProxy version 7.6.1 and below, version 7.4.8 and below, 7.2 all versions, 7.0 all versions and FortiOS version 7.6.2 and below, version 7.4.8 and below, 7.2 all versions, 7.0 all versions ZTNA proxy may allow an unauthenticated attacker in a man-in-the middle position to intercept and tamper with connections to the ZTNA proxy",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-25253"
+    },
+    {
+      "id": "CVE-2026-55841",
+      "platform": "Fortinet",
+      "title": "FortiGate Vulnerability (CVE-2026-55841)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-08-28",
+      "cisaKev": false,
+      "description": "Graylog is a free and open log management platform. Prior to Graylog Server versions 6.3.12, 7.0.7, and 7.1.2 and Graylog Forwarder version 7.3, the FortiGate key-value syslog parser in graylog2-server/src/main/java/org/graylog2/inputs/codecs/GLFortiGateSyslogEvent.java and graylog2-server/src/main/java/org/graylog2/inputs/codecs/SyslogCodec.java mishandles field-like text inside quoted values. GLFortiGateSyslogEvent.getFields() uses KV_PATTERN and QUOTED_KV_PATTERN, while SyslogCodec.parse() invokes the FortiGateSyslogEvent parser; crafted values containing = or backslash-escaped quotes can cause embedded keys such as srcip, dstip, date, time, and tz to remove or overwrite original top-level fields or produce an invalid message that Graylog discards. An unauthenticated network sender who can submit syslog messages can therefore manipulate security-log fields or evade logging to obscure malicious activity. This issue is fixed in Graylog Server versions 6.3.12, 7.0.7, and 7.1.2 and Graylog Forwarder version 7.3.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-55841"
     },
     {
       "id": "CVE-2021-27070",
