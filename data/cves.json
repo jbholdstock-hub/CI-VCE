@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T22:39:21.384729+00:00",
-  "total": 640,
+  "lastUpdated": "2026-12-23T04:09:04.812132+00:00",
+  "total": 656,
   "vulnerabilities": [
     {
       "id": "CVE-2025-57870",
@@ -65,7 +65,7 @@
     {
       "id": "CVE-2024-40766",
       "platform": "SonicWall",
-      "title": "SonicWall Vulnerability (CVE-2024-40766)",
+      "title": "SonicOS Vulnerability (CVE-2024-40766)",
       "score": 9.8,
       "severity": "CRITICAL",
       "vector": "NETWORK",
@@ -161,7 +161,7 @@
     {
       "id": "CVE-2024-22394",
       "platform": "SonicWall",
-      "title": "SonicWall Vulnerability (CVE-2024-22394)",
+      "title": "SonicOS Vulnerability (CVE-2024-22394)",
       "score": 9.8,
       "severity": "CRITICAL",
       "vector": "NETWORK",
@@ -193,6 +193,30 @@
       "cisaKev": false,
       "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+      "id": "CVE-2022-22274",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2022-22274)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2022-03-25",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow vulnerability in the SonicOS via HTTP request allows a remote unauthenticated attacker to cause Denial of Service (DoS) or potentially results in code execution in the firewall.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-22274"
+    },
+    {
+      "id": "CVE-2025-40600",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2025-40600)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2025-07-29",
+      "cisaKev": false,
+      "description": "Use of Externally-Controlled Format String vulnerability in the SonicOS SSL VPN interface allows a remote unauthenticated attacker to cause service disruption.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-40600"
     },
     {
       "id": "CVE-2025-55754",
@@ -397,6 +421,78 @@
       "cisaKev": false,
       "description": "An improper access control vulnerability has been identified in the SonicWall Network Security Manager (NSM) on-prem in export settings, potentially allowing a remote authenticated attacker to obtain sensitive information. This may allow the attacker to escalate privileges to an administrator or to intercept communications of other users of the NSM instance.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-96540"
+    },
+    {
+      "id": "CVE-2021-20046",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2021-20046)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2022-01-10",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow in the SonicOS HTTP Content-Length response header allows a remote authenticated attacker to cause Denial of Service (DoS) and potentially results in code execution in the firewall. This vulnerability affected SonicOS Gen 5, Gen 6 and Gen 7 firmware versions.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20046"
+    },
+    {
+      "id": "CVE-2021-20048",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2021-20048)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2022-01-10",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow in the SonicOS SessionID HTTP response header allows a remote authenticated attacker to cause Denial of Service (DoS) and potentially results in code execution in the firewall. This vulnerability affected SonicOS Gen 5, Gen 6 and Gen 7 firmware versions.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20048"
+    },
+    {
+      "id": "CVE-2023-1101",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2023-1101)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-03-02",
+      "cisaKev": false,
+      "description": "SonicOS SSLVPN improper restriction of excessive MFA attempts vulnerability allows an authenticated attacker to use excessive MFA codes.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-1101"
+    },
+    {
+      "id": "CVE-2023-41715",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2023-41715)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-10-17",
+      "cisaKev": false,
+      "description": "SonicOS post-authentication Improper Privilege Management vulnerability in the SonicOS SSL VPN Tunnel allows users to elevate their privileges inside the tunnel.\n",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-41715"
+    },
+    {
+      "id": "CVE-2026-107154",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2026-107154)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-11-06",
+      "cisaKev": false,
+      "description": "A session validation vulnerability has been identified in the SonicOS management interface, which in specific conditions could potentially enable a remote unauthenticated attacker to perform unauthorized operations.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-107154"
+    },
+    {
+      "id": "CVE-2026-107155",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2026-107155)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-11-06",
+      "cisaKev": false,
+      "description": "A permissive cross-domain policy vulnerability has been identified in the SonicOS management interface, which in specific conditions could potentially enable a remote unauthenticated attacker to perform unauthorized operations.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-107155"
     },
     {
       "id": "CVE-2026-126180",
@@ -637,18 +733,6 @@
       "cisaKev": true,
       "description": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320"
-    },
-    {
-      "id": "CVE-2026-19868",
-      "platform": "SonicWall",
-      "title": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2026-11-06",
-      "cisaKev": true,
-      "description": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868"
     },
     {
       "id": "CVE-2026-76418",
@@ -7107,6 +7191,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126181"
     },
     {
+      "id": "CVE-2026-0204",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2026-0204)",
+      "score": 8.0,
+      "severity": "HIGH",
+      "vector": "ADJACENT_NETWORK",
+      "published": "2026-04-29",
+      "cisaKev": false,
+      "description": "A vulnerability in the access control mechanism of SonicOS may allow certain management interface functions to be accessible under specific conditions.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-0204"
+    },
+    {
       "id": "CVE-2026-81963",
       "platform": "Windows Server",
       "title": "Windows Update Stack EoP Zero-Day",
@@ -7371,6 +7467,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-9287"
     },
     {
+      "id": "CVE-2026-19868",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2026-19868)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-11-06",
+      "cisaKev": true,
+      "description": "An authentication enforcement vulnerability in SonicOS SSLVPN service may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868"
+    },
+    {
       "id": "CVE-2024-24749",
       "platform": "Windows Server",
       "title": "Windows Server Vulnerability (CVE-2024-24749)",
@@ -7537,6 +7645,90 @@
       "cisaKev": false,
       "description": "Missing Authentication for Critical Function Vulnerability in the SonicWall Email Security Capture ATP console allows a remote unauthenticated attacker to modify Capture ATP sample verdicts.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-149392"
+    },
+    {
+      "id": "CVE-2021-20027",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2021-20027)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2021-06-14",
+      "cisaKev": false,
+      "description": "A buffer overflow vulnerability in SonicOS allows a remote attacker to cause a Denial of Service (DoS) by sending a specially crafted request. This vulnerability affects SonicOS Gen5, Gen6, Gen7 platforms, and SonicOSv virtual firewalls.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20027"
+    },
+    {
+      "id": "CVE-2022-22278",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2022-22278)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2022-04-27",
+      "cisaKev": false,
+      "description": "A vulnerability in SonicOS CFS (Content filtering service) returns a large 403 forbidden HTTP response message to the source address when users try to access prohibited resource this allows an attacker to cause HTTP Denial of Service (DoS) attack",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-22278"
+    },
+    {
+      "id": "CVE-2023-0656",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2023-0656)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-03-02",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow vulnerability in the SonicOS allows a remote unauthenticated attacker to cause Denial of Service (DoS), which could cause an impacted firewall to crash.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-0656"
+    },
+    {
+      "id": "CVE-2023-41713",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2023-41713)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-10-17",
+      "cisaKev": false,
+      "description": "SonicOS Use of Hard-coded Password vulnerability in the 'dynHandleBuyToolbar' demo function.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-41713"
+    },
+    {
+      "id": "CVE-2024-29012",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2024-29012)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-06-20",
+      "cisaKev": false,
+      "description": "Stack-based buffer overflow vulnerability in the SonicOS HTTP server allows an authenticated remote attacker to cause Denial of Service (DoS) via sscanf function.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-29012"
+    },
+    {
+      "id": "CVE-2024-40764",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2024-40764)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-07-18",
+      "cisaKev": false,
+      "description": "Heap-based buffer overflow vulnerability in the SonicOS IPSec VPN allows an unauthenticated remote attacker to cause Denial of Service (DoS).",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-40764"
+    },
+    {
+      "id": "CVE-2025-40601",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2025-40601)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-11-20",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow vulnerability in the SonicOS SSLVPN service allows a remote unauthenticated attacker to cause Denial of Service (DoS), which could cause an impacted firewall to crash.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-40601"
     },
     {
       "id": "CVE-2020-9290",
