@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T04:17:06.987206+00:00",
-  "total": 648,
+  "lastUpdated": "2026-12-24T12:59:14.744102+00:00",
+  "total": 656,
   "vulnerabilities": [
     {
       "id": "CVE-2025-57870",
@@ -231,6 +231,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-55754"
     },
     {
+      "id": "CVE-2023-47534",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2023-47534)",
+      "score": 9.6,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2024-03-12",
+      "cisaKev": false,
+      "description": "A improper neutralization of formula elements in a csv file vulnerability in Fortinet FortiClientEMS 7.2.0 through 7.2.2, FortiClientEMS 7.0.0 through 7.0.10, FortiClientEMS 6.4 all versions, FortiClientEMS 06.02 all versions, FortiClientEMS 6.2 all versions, FortiClientEMS 06.00 all versions, FortiClientEMS 6.0 all versions allows attacker to execute unauthorized code or commands via specially crafted packets.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-47534"
+    },
+    {
       "id": "CVE-2026-78327",
       "platform": "SonicWall",
       "title": "SonicWall Vulnerability (CVE-2026-78327)",
@@ -337,6 +349,30 @@
       "cisaKev": false,
       "description": "On Windows, a compromised content process could use bad StreamData sent over AudioIPC to trigger a use-after-free in the Browser process. This could have led to a sandbox escape. This vulnerability was fixed in Firefox 136, Firefox ESR 115.21, Firefox ESR 128.8, Thunderbird 136, and Thunderbird 128.8.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-1930"
+    },
+    {
+      "id": "CVE-2019-5589",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2019-5589)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2019-05-28",
+      "cisaKev": false,
+      "description": "A untrusted search path vulnerability in Fortinet  may allow attacker to execute unauthorized code or commands via network exploitable",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2019-5589"
+    },
+    {
+      "id": "CVE-2023-45581",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2023-45581)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-02-15",
+      "cisaKev": false,
+      "description": "An improper privilege management vulnerability [CWE-269] vulnerability in Fortinet FortiClientEMS 7.2.0 through 7.2.2, FortiClientEMS 7.0.6 through 7.0.10, FortiClientEMS 7.0.0 through 7.0.4, FortiClientEMS 6.4 all versions, FortiClientEMS 06.02 all versions, FortiClientEMS 6.2 all versions allows an\u00a0Site administrator with Super Admin privileges to perform global administrative operations affecting other sites via crafted HTTP or HTTPS requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-45581"
     },
     {
       "id": "CVE-2023-29181",
@@ -541,6 +577,18 @@
       "cisaKev": false,
       "description": "After downloading a Windows <code>.url</code> shortcut from the local filesystem, an attacker could supply a remote path that would lead to unexpected network requests from the operating system. This also had the potential to leak NTLM credentials to the resource.<br>*This bug only affects Firefox on Windows. Other operating systems are unaffected.*. This vulnerability affects Firefox < 110, Thunderbird < 102.8, and Firefox ESR < 102.8.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-25734"
+    },
+    {
+      "id": "CVE-2025-52970",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2025-52970)",
+      "score": 8.1,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-08-12",
+      "cisaKev": false,
+      "description": "A improper handling of parameters vulnerability in Fortinet FortiWeb 7.6.0 through 7.6.3, FortiWeb 7.4.0 through 7.4.7, FortiWeb 7.2.0 through 7.2.10, FortiWeb 7.0.0 through 7.0.10 may allow an unauthenticated remote attacker with non-public information pertaining to the device and targeted user to gain admin privileges on the device via a specially crafted request.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-52970"
     },
     {
       "id": "CVE-2026-142383",
@@ -7407,6 +7455,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-69217"
     },
     {
+      "id": "CVE-2020-9287",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2020-9287)",
+      "score": 7.7,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2020-03-15",
+      "cisaKev": false,
+      "description": "A untrusted search path vulnerability in Fortinet  may allow attacker to execute unauthorized code or commands via network exploitable",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-9287"
+    },
+    {
       "id": "CVE-2026-19868",
       "platform": "SonicWall",
       "title": "SonicOS Vulnerability (CVE-2026-19868)",
@@ -7671,6 +7731,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-40601"
     },
     {
+      "id": "CVE-2020-9290",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2020-9290)",
+      "score": 7.3,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2020-03-15",
+      "cisaKev": false,
+      "description": "A untrusted search path vulnerability in Fortinet  may allow attacker to execute unauthorized code or commands via network exploitable",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-9290"
+    },
+    {
       "id": "CVE-2021-20022",
       "platform": "SonicWall",
       "title": "SonicWall Vulnerability (CVE-2021-20022)",
@@ -7683,16 +7755,28 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20022"
     },
     {
-      "id": "CVE-2025-53744",
+      "id": "CVE-2025-31104",
       "platform": "Fortinet",
-      "title": "FortiOS Vulnerability (CVE-2025-53744)",
+      "title": "Fortinet Vulnerability (CVE-2025-31104)",
       "score": 7.2,
       "severity": "HIGH",
       "vector": "NETWORK",
-      "published": "2025-08-12",
+      "published": "2025-06-10",
       "cisaKev": false,
-      "description": "An incorrect privilege assignment vulnerability [CWE-266] in FortiOS Security Fabric version 7.6.0 through 7.6.2, 7.4.0 through 7.4.7, 7.2 all versions, 7.0 all versions, 6.4 all versions, may allow a remote authenticated attacker with high privileges to escalate their privileges to super-admin via registering the device to a malicious FortiManager.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-53744"
+      "description": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiADC 7.6.0 through 7.6.1, FortiADC 7.4.0 through 7.4.6, FortiADC 7.2.0 through 7.2.7, FortiADC 7.1.0 through 7.1.4, FortiADC 7.0 all versions, FortiADC 6.2 all versions, FortiADC 6.1 all versions, FortiADC 6.0 all versions, FortiADC 5.4 all versions, FortiADC 5.3 all versions, FortiADC 5.2 all versions, FortiADC 5.1 all versions, FortiADC 5.0 all versions, FortiADC 4.8 all versions, FortiADC 4.7 all versions, FortiADC 4.6 all versions, FortiADC 4.5 all versions, FortiADC 4.4 all versions, FortiADC 4.3 all versions, FortiADC 4.2 all versions, FortiADC 4.1 all versions, FortiADC 4.0 all versions, FortiADC 3.2 all versions, FortiADC 3.1 all versions, FortiADC 3.0 all versions may allow attacker to execute unauthorized code or commands via <insert attack vector here>",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-31104"
+    },
+    {
+      "id": "CVE-2025-47856",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2025-47856)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-10-14",
+      "cisaKev": false,
+      "description": "Two improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerabilities [CWE-78] in Fortinet FortiVoice version 7.2.0, 7.0.0 through 7.0.6 and before 6.4.10 allows a privileged attacker to execute arbitrary code or commands via crafted HTTP/HTTPS or CLI requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-47856"
     },
     {
       "id": "CVE-2024-50571",
@@ -7705,6 +7789,18 @@
       "cisaKev": false,
       "description": "A heap-based buffer overflow vulnerability in Fortinet FortiAnalyzer 7.6.0 through 7.6.2, FortiAnalyzer 7.4.0 through 7.4.5, FortiAnalyzer 7.2.0 through 7.2.9, FortiAnalyzer 7.0.0 through 7.0.13, FortiAnalyzer 6.4 all versions, FortiAnalyzer 6.2 all versions, FortiAnalyzer 6.0 all versions, FortiAnalyzer Cloud 7.4.1 through 7.4.5, FortiAnalyzer Cloud 7.2.1 through 7.2.9, FortiAnalyzer Cloud 7.0.1 through 7.0.13, FortiAnalyzer Cloud 6.4 all versions, FortiManager 7.6.0 through 7.6.1, FortiManager 7.4.0 through 7.4.5, FortiManager 7.2.0 through 7.2.9, FortiManager 7.0.0 through 7.0.13, FortiManager 6.4 all versions, FortiManager 6.2 all versions, FortiManager 6.0 all versions, FortiManager Cloud 7.6.2, FortiManager Cloud 7.4.1 through 7.4.5, FortiManager Cloud 7.2.1 through 7.2.9, FortiManager Cloud 7.0.1 through 7.0.13, FortiManager Cloud 6.4 all versions, FortiOS 7.6.0 through 7.6.2, FortiOS 7.4.0 through 7.4.6, FortiOS 7.2.0 through 7.2.10, FortiOS 7.0.0 through 7.0.16, FortiOS 6.4.0 through 6.4.15, FortiOS 6.2 all versions, FortiProxy 7.6.0 through 7.6.1, FortiProxy 7.4.0 through 7.4.7, FortiProxy 7.2.0 through 7.2.12, FortiProxy 7.0.0 through 7.0.19, FortiProxy 2.0 all versions, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions allows attacker to execute unauthorized code or commands via specifically crafted requests.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-50571"
+    },
+    {
+      "id": "CVE-2025-53744",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2025-53744)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-08-12",
+      "cisaKev": false,
+      "description": "An incorrect privilege assignment vulnerability [CWE-266] in FortiOS Security Fabric version 7.6.0 through 7.6.2, 7.4.0 through 7.4.7, 7.2 all versions, 7.0 all versions, 6.4 all versions, may allow a remote authenticated attacker with high privileges to escalate their privileges to super-admin via registering the device to a malicious FortiManager.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-53744"
     },
     {
       "id": "CVE-2026-4112",
