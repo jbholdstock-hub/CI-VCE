@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T15:11:53.405975+00:00",
+  "lastUpdated": "2026-12-29T01:23:36.987366+00:00",
   "total": 655,
   "vulnerabilities": [
     {
@@ -61,6 +61,18 @@
       "cisaKev": false,
       "description": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-72979"
+    },
+    {
+      "id": "CVE-2026-152654",
+      "platform": "SonicWall",
+      "title": "SonicWall Vulnerability (CVE-2026-152654)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2026-12-17",
+      "cisaKev": true,
+      "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
     },
     {
       "id": "CVE-2024-40766",
@@ -181,18 +193,6 @@
       "cisaKev": false,
       "description": "Download of Code Without Integrity Check Vulnerability in the SonicWall Email Security appliance loads root filesystem images without verifying signatures, allowing attackers with VMDK or datastore access to modify system files and gain persistent arbitrary code execution.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-40604"
-    },
-    {
-      "id": "CVE-2026-152654",
-      "platform": "SonicWall",
-      "title": "SonicWall Vulnerability (CVE-2026-152654)",
-      "score": 9.8,
-      "severity": "CRITICAL",
-      "vector": "NETWORK",
-      "published": "2026-12-17",
-      "cisaKev": false,
-      "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
     },
     {
       "id": "CVE-2022-22274",
