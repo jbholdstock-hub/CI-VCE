@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T14:15:38.659881+00:00",
-  "total": 616,
+  "lastUpdated": "2027-01-01T23:02:49.604860+00:00",
+  "total": 652,
   "vulnerabilities": [
     {
       "id": "CVE-2025-57870",
@@ -77,7 +77,7 @@
     {
       "id": "CVE-2024-40766",
       "platform": "SonicWall",
-      "title": "SonicWall Vulnerability (CVE-2024-40766)",
+      "title": "SonicOS Vulnerability (CVE-2024-40766)",
       "score": 9.8,
       "severity": "CRITICAL",
       "vector": "NETWORK",
@@ -85,6 +85,30 @@
       "cisaKev": true,
       "description": "An improper access control vulnerability has been identified in the SonicWall SonicOS management access, potentially leading to unauthorized resource access and in specific conditions, causing the firewall to crash. This issue affects SonicWall Firewall Gen 5 and Gen 6 devices, as well as Gen 7 devices running SonicOS 7.0.1-5035 and older versions.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-40766"
+    },
+    {
+      "id": "CVE-2024-21762",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2024-21762)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2024-02-09",
+      "cisaKev": true,
+      "description": "A out-of-bounds write vulnerability in Fortinet FortiOS 7.4.0 through 7.4.2, FortiOS 7.2.0 through 7.2.6, FortiOS 7.0.0 through 7.0.13, FortiOS 6.4.0 through 6.4.14, FortiOS 6.2.0 through 6.2.15, FortiOS 6.0 all versions, FortiProxy 7.4.0 through 7.4.2, FortiProxy 7.2.0 through 7.2.8, FortiProxy 7.0.0 through 7.0.14, FortiProxy 2.0.0 through 2.0.13, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions allows attacker to execute unauthorized code or commands via specifically crafted requests",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-21762"
+    },
+    {
+      "id": "CVE-2020-12812",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2020-12812)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2020-07-24",
+      "cisaKev": true,
+      "description": "An improper authentication vulnerability in SSL VPN in FortiOS 6.4.0, 6.2.0 to 6.2.3, 6.0.9 and below may result in a user being able to log in successfully without being prompted for the second factor of authentication (FortiToken) if they changed the case of their username.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-12812"
     },
     {
       "id": "CVE-2022-1884",
@@ -149,7 +173,7 @@
     {
       "id": "CVE-2024-22394",
       "platform": "SonicWall",
-      "title": "SonicWall Vulnerability (CVE-2024-22394)",
+      "title": "SonicOS Vulnerability (CVE-2024-22394)",
       "score": 9.8,
       "severity": "CRITICAL",
       "vector": "NETWORK",
@@ -171,6 +195,30 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-40604"
     },
     {
+      "id": "CVE-2022-22274",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2022-22274)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2022-03-25",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow vulnerability in the SonicOS via HTTP request allows a remote unauthenticated attacker to cause Denial of Service (DoS) or potentially results in code execution in the firewall.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-22274"
+    },
+    {
+      "id": "CVE-2025-40600",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2025-40600)",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2025-07-29",
+      "cisaKev": false,
+      "description": "Use of Externally-Controlled Format String vulnerability in the SonicOS SSL VPN interface allows a remote unauthenticated attacker to cause service disruption.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-40600"
+    },
+    {
       "id": "CVE-2025-55754",
       "platform": "Windows Desktop",
       "title": "Windows 11 Vulnerability (CVE-2025-55754)",
@@ -181,6 +229,18 @@
       "cisaKev": false,
       "description": "Improper Neutralization of Escape, Meta, or Control Sequences vulnerability in Apache Tomcat.\n\nTomcat did not escape ANSI escape sequences in log messages. If Tomcat was running in a console on a Windows operating system, and the console supported ANSI escape sequences, it was possible for an attacker to use a specially crafted URL to inject ANSI escape sequences to manipulate the console and the clipboard and attempt to trick an administrator into running an attacker controlled command. While no attack vector was found, it may have been possible to mount this attack on other operating systems.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.10, from 10.1.0-M1 through 10.1.44, from 9.0.40 through 9.0.108.\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected: 8.5.60 though 8.5.100. Other, older, EOL versions may also be affected.\nUsers are recommended to upgrade to version 11.0.11 or later, 10.1.45 or later or 9.0.109 or later, which fix the issue.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-55754"
+    },
+    {
+      "id": "CVE-2023-47534",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2023-47534)",
+      "score": 9.6,
+      "severity": "CRITICAL",
+      "vector": "NETWORK",
+      "published": "2024-03-12",
+      "cisaKev": false,
+      "description": "A improper neutralization of formula elements in a csv file vulnerability in Fortinet FortiClientEMS 7.2.0 through 7.2.2, FortiClientEMS 7.0.0 through 7.0.10, FortiClientEMS 6.4 all versions, FortiClientEMS 06.02 all versions, FortiClientEMS 6.2 all versions, FortiClientEMS 06.00 all versions, FortiClientEMS 6.0 all versions allows attacker to execute unauthorized code or commands via specially crafted packets.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-47534"
     },
     {
       "id": "CVE-2026-78327",
@@ -279,6 +339,42 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-1930"
     },
     {
+      "id": "CVE-2019-5589",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2019-5589)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2019-05-28",
+      "cisaKev": false,
+      "description": "A untrusted search path vulnerability in Fortinet  may allow attacker to execute unauthorized code or commands via network exploitable",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2019-5589"
+    },
+    {
+      "id": "CVE-2023-45581",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2023-45581)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-02-15",
+      "cisaKev": false,
+      "description": "An improper privilege management vulnerability [CWE-269] vulnerability in Fortinet FortiClientEMS 7.2.0 through 7.2.2, FortiClientEMS 7.0.6 through 7.0.10, FortiClientEMS 7.0.0 through 7.0.4, FortiClientEMS 6.4 all versions, FortiClientEMS 06.02 all versions, FortiClientEMS 6.2 all versions allows an\u00a0Site administrator with Super Admin privileges to perform global administrative operations affecting other sites via crafted HTTP or HTTPS requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-45581"
+    },
+    {
+      "id": "CVE-2023-29181",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2023-29181)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-02-22",
+      "cisaKev": false,
+      "description": "A use of externally-controlled format string vulnerability in Fortinet FortiOS 7.2.0 through 7.2.4, FortiOS 7.0.0 through 7.0.11, FortiOS 6.4.0 through 6.4.12, FortiOS 6.2.0 through 6.2.14, FortiOS 6.0.0 through 6.0.16, FortiOS 5.6 all versions, FortiOS 5.4 all versions, FortiOS 5.2 all versions, FortiOS 5.0 all versions, FortiOS 4.3 all versions, FortiOS 4.2 all versions, FortiOS 4.1 all versions, FortiOS 4.0 all versions, FortiPAM 1.0 all versions, FortiProxy 7.2.0 through 7.2.4, FortiProxy 7.0.0 through 7.0.10, FortiProxy 2.0.0 through 2.0.12, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions allows attacker to execute unauthorized code or commands via specially crafted command.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-29181"
+    },
+    {
       "id": "CVE-2024-29014",
       "platform": "SonicWall",
       "title": "SonicWall Vulnerability (CVE-2024-29014)",
@@ -301,6 +397,78 @@
       "cisaKev": false,
       "description": "An improper access control vulnerability has been identified in the SonicWall Network Security Manager (NSM) on-prem in export settings, potentially allowing a remote authenticated attacker to obtain sensitive information. This may allow the attacker to escalate privileges to an administrator or to intercept communications of other users of the NSM instance.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-96540"
+    },
+    {
+      "id": "CVE-2021-20046",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2021-20046)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2022-01-10",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow in the SonicOS HTTP Content-Length response header allows a remote authenticated attacker to cause Denial of Service (DoS) and potentially results in code execution in the firewall. This vulnerability affected SonicOS Gen 5, Gen 6 and Gen 7 firmware versions.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20046"
+    },
+    {
+      "id": "CVE-2021-20048",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2021-20048)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2022-01-10",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow in the SonicOS SessionID HTTP response header allows a remote authenticated attacker to cause Denial of Service (DoS) and potentially results in code execution in the firewall. This vulnerability affected SonicOS Gen 5, Gen 6 and Gen 7 firmware versions.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20048"
+    },
+    {
+      "id": "CVE-2023-1101",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2023-1101)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-03-02",
+      "cisaKev": false,
+      "description": "SonicOS SSLVPN improper restriction of excessive MFA attempts vulnerability allows an authenticated attacker to use excessive MFA codes.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-1101"
+    },
+    {
+      "id": "CVE-2023-41715",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2023-41715)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-10-17",
+      "cisaKev": false,
+      "description": "SonicOS post-authentication Improper Privilege Management vulnerability in the SonicOS SSL VPN Tunnel allows users to elevate their privileges inside the tunnel.\n",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-41715"
+    },
+    {
+      "id": "CVE-2026-107154",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2026-107154)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-11-06",
+      "cisaKev": false,
+      "description": "A session validation vulnerability has been identified in the SonicOS management interface, which in specific conditions could potentially enable a remote unauthenticated attacker to perform unauthorized operations.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-107154"
+    },
+    {
+      "id": "CVE-2026-107155",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2026-107155)",
+      "score": 8.8,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-11-06",
+      "cisaKev": false,
+      "description": "A permissive cross-domain policy vulnerability has been identified in the SonicOS management interface, which in specific conditions could potentially enable a remote unauthenticated attacker to perform unauthorized operations.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-107155"
     },
     {
       "id": "CVE-2026-126180",
@@ -363,6 +531,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2018-12220"
     },
     {
+      "id": "CVE-2022-42476",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2022-42476)",
+      "score": 8.2,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2023-03-07",
+      "cisaKev": false,
+      "description": "A relative path traversal vulnerability [CWE-23] vulnerability in Fortinet FortiOS 7.2.0 through 7.2.3, FortiOS 7.0.0 through 7.0.8, FortiOS 6.4.0 through 6.4.11, FortiOS 6.2.0 through 6.2.12, FortiProxy 7.2.0 through 7.2.1, FortiProxy 7.0.0 through 7.0.7, FortiProxy 2.0.0 through 2.0.11, FortiProxy 1.2 all versions, FortiProxy 01.02 all versions, FortiProxy 1.1 all versions, FortiProxy 01.01 all versions allows privileged VDOM administrators to escalate their privileges to super admin of the box via crafted CLI requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-42476"
+    },
+    {
       "id": "CVE-2018-8476",
       "platform": "Windows Server",
       "title": "Windows Server Vulnerability (CVE-2018-8476)",
@@ -385,6 +565,30 @@
       "cisaKev": false,
       "description": "After downloading a Windows <code>.url</code> shortcut from the local filesystem, an attacker could supply a remote path that would lead to unexpected network requests from the operating system. This also had the potential to leak NTLM credentials to the resource.<br>*This bug only affects Firefox on Windows. Other operating systems are unaffected.*. This vulnerability affects Firefox < 110, Thunderbird < 102.8, and Firefox ESR < 102.8.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-25734"
+    },
+    {
+      "id": "CVE-2025-52970",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2025-52970)",
+      "score": 8.1,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-08-12",
+      "cisaKev": false,
+      "description": "A improper handling of parameters vulnerability in Fortinet FortiWeb 7.6.0 through 7.6.3, FortiWeb 7.4.0 through 7.4.7, FortiWeb 7.2.0 through 7.2.10, FortiWeb 7.0.0 through 7.0.10 may allow an unauthenticated remote attacker with non-public information pertaining to the device and targeted user to gain admin privileges on the device via a specially crafted request.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-52970"
+    },
+    {
+      "id": "CVE-2025-49201",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2025-49201)",
+      "score": 8.1,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-10-14",
+      "cisaKev": false,
+      "description": "A weak authentication vulnerability in Fortinet FortiPAM 1.5.0, FortiPAM 1.4.0 through 1.4.2, FortiPAM 1.3 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions, FortiSwitchManager 7.2.0 through 7.2.4 allows attacker to execute unauthorized code or commands via specially crafted http requests",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-49201"
     },
     {
       "id": "CVE-2026-142383",
@@ -529,18 +733,6 @@
       "cisaKev": true,
       "description": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320"
-    },
-    {
-      "id": "CVE-2026-19868",
-      "platform": "SonicWall",
-      "title": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2026-11-06",
-      "cisaKev": true,
-      "description": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868"
     },
     {
       "id": "CVE-2026-76418",
@@ -2653,18 +2845,6 @@
       "cisaKev": true,
       "description": "Microsoft Windows SmartScreen contains a security feature bypass vulnerability that allows an attacker to bypass the SmartScreen user experience and inject code to potentially gain code execution, which could lead to some data exposure, lack of system availability, or both.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-21351"
-    },
-    {
-      "id": "CVE-2024-21762",
-      "platform": "Fortinet",
-      "title": "Fortinet FortiOS Out-of-Bound Write Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2024-02-09",
-      "cisaKev": true,
-      "description": "Fortinet FortiOS contains an out-of-bound write vulnerability that allows a remote unauthenticated attacker to execute code or commands via specially crafted HTTP requests.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-21762"
     },
     {
       "id": "CVE-2023-29357",
@@ -6003,18 +6183,6 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2019-5591"
     },
     {
-      "id": "CVE-2020-12812",
-      "platform": "Fortinet",
-      "title": "Fortinet FortiOS SSL VPN Improper Authentication Vulnerability",
-      "score": 8.0,
-      "severity": "HIGH",
-      "vector": "NETWORK",
-      "published": "2021-11-03",
-      "cisaKev": true,
-      "description": "Fortinet FortiOS SSL VPN contains an improper authentication vulnerability that may allow a user to login successfully without being prompted for the second factor of authentication (FortiToken) if they change the case in their username.",
-      "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-12812"
-    },
-    {
       "id": "CVE-2018-13379",
       "platform": "Fortinet",
       "title": "Fortinet FortiOS SSL VPN Path Traversal Vulnerability",
@@ -7023,6 +7191,18 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126181"
     },
     {
+      "id": "CVE-2026-0204",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2026-0204)",
+      "score": 8.0,
+      "severity": "HIGH",
+      "vector": "ADJACENT_NETWORK",
+      "published": "2026-04-29",
+      "cisaKev": false,
+      "description": "A vulnerability in the access control mechanism of SonicOS may allow certain management interface functions to be accessible under specific conditions.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-0204"
+    },
+    {
       "id": "CVE-2026-81963",
       "platform": "Windows Server",
       "title": "Windows Update Stack EoP Zero-Day",
@@ -7239,6 +7419,30 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-69217"
     },
     {
+      "id": "CVE-2020-9287",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2020-9287)",
+      "score": 7.7,
+      "severity": "HIGH",
+      "vector": "LOCAL",
+      "published": "2020-03-15",
+      "cisaKev": false,
+      "description": "A untrusted search path vulnerability in Fortinet  may allow attacker to execute unauthorized code or commands via network exploitable",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-9287"
+    },
+    {
+      "id": "CVE-2026-19868",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2026-19868)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2026-11-06",
+      "cisaKev": true,
+      "description": "An authentication enforcement vulnerability in SonicOS SSLVPN service may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868"
+    },
+    {
       "id": "CVE-2018-8450",
       "platform": "Windows Server",
       "title": "Windows Vulnerability (CVE-2018-8450)",
@@ -7287,6 +7491,102 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-32214"
     },
     {
+      "id": "CVE-2023-22640",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2023-22640)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-05-03",
+      "cisaKev": false,
+      "description": "A out-of-bounds write vulnerability in Fortinet FortiOS 7.2.0 through 7.2.3, FortiOS 7.0.0 through 7.0.10, FortiOS 6.4.0 through 6.4.11, FortiOS 6.2.0 through 6.2.13, FortiOS 6.0.0 through 6.0.16, FortiProxy 7.2.0 through 7.2.1, FortiProxy 7.0.0 through 7.0.7, FortiProxy 2.0 all versions, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions allows an authenticated attacker to execute unauthorized code or commands via specifically crafted requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-22640"
+    },
+    {
+      "id": "CVE-2023-29180",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2023-29180)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-02-22",
+      "cisaKev": false,
+      "description": "A null pointer dereference vulnerability in Fortinet FortiOS 7.2.0 through 7.2.4, FortiOS 7.0.0 through 7.0.11, FortiOS 6.4.0 through 6.4.12, FortiOS 6.2.0 through 6.2.14, FortiOS 6.0.0 through 6.0.16, FortiProxy 7.2.0 through 7.2.3, FortiProxy 7.0.0 through 7.0.10, FortiProxy 2.0.0 through 2.0.12, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions allows attacker to denial of service via specially crafted HTTP requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-29180"
+    },
+    {
+      "id": "CVE-2023-41677",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2023-41677)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-04-09",
+      "cisaKev": false,
+      "description": "A insufficiently protected credentials vulnerability in Fortinet FortiOS 7.4.0 through 7.4.1, FortiOS 7.2.0 through 7.2.6, FortiOS 7.0.0 through 7.0.12, FortiOS 6.4.0 through 6.4.14, FortiOS 6.2.0 through 6.2.15, FortiOS 6.0 all versions, FortiProxy 7.4.0 through 7.4.1, FortiProxy 7.2.0 through 7.2.7, FortiProxy 7.0.0 through 7.0.13, FortiProxy 2.0 all versions, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions allows attacker to execute unauthorized code or commands via targeted social engineering attack",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-41677"
+    },
+    {
+      "id": "CVE-2024-26010",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2024-26010)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-06-11",
+      "cisaKev": false,
+      "description": "A stack-based buffer overflow vulnerability in Fortinet FortiOS 7.4.0 through 7.4.3, FortiOS 7.2.0 through 7.2.7, FortiOS 7.0.0 through 7.0.14, FortiOS 6.4 all versions, FortiOS 6.2 all versions, FortiOS 6.0 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions, FortiProxy 7.4.0 through 7.4.3, FortiProxy 7.2.0 through 7.2.9, FortiProxy 7.0.0 through 7.0.16, FortiProxy 2.0 all versions, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions, FortiSwitchManager 7.2.0 through 7.2.3, FortiSwitchManager 7.0.1 through 7.0.3 allows attacker to execute unauthorized code or commands via specially crafted packets.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-26010"
+    },
+    {
+      "id": "CVE-2024-46670",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2024-46670)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-01-14",
+      "cisaKev": false,
+      "description": "An\u00a0Out-of-bounds Read vulnerability [CWE-125] vulnerability in Fortinet FortiOS 7.6.0, FortiOS 7.4.0 through 7.4.4, FortiOS 7.2.0 through 7.2.9 may allow an unauthenticated remote attacker to trigger memory consumption leading to Denial of Service via crafted requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-46670"
+    },
+    {
+      "id": "CVE-2024-48884",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2024-48884)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-01-14",
+      "cisaKev": false,
+      "description": "A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiManager 7.6.0 through 7.6.1, FortiManager 7.4.1 through 7.4.3, FortiManager Cloud 7.4.1 through 7.4.3, FortiOS 7.6.0, FortiOS 7.4.0 through 7.4.4, FortiOS 7.2.0 through 7.2.9, FortiOS 7.0.0 through 7.0.15, FortiOS 6.4.0 through 6.4.15, FortiProxy 7.4.0 through 7.4.5, FortiProxy 7.2.0 through 7.2.11, FortiProxy 7.0.0 through 7.0.18, FortiProxy 2.0 all versions, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions may allow a remote authenticated attacker with access to the security fabric interface and port to write arbitrary files or a remote unauthenticated attacker to delete an arbitrary folder",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-48884"
+    },
+    {
+      "id": "CVE-2025-25253",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2025-25253)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "ADJACENT_NETWORK",
+      "published": "2025-10-14",
+      "cisaKev": false,
+      "description": "An Improper Validation of Certificate with Host Mismatch vulnerability [CWE-297] in FortiProxy version 7.6.1 and below, version 7.4.8 and below, 7.2 all versions, 7.0 all versions and FortiOS version 7.6.2 and below, version 7.4.8 and below, 7.2 all versions, 7.0 all versions ZTNA proxy may allow an unauthenticated attacker in a man-in-the middle position to intercept and tamper with connections to the ZTNA proxy",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-25253"
+    },
+    {
+      "id": "CVE-2025-57740",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2025-57740)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-10-14",
+      "cisaKev": false,
+      "description": "An Heap-based Buffer Overflow vulnerability [CWE-122] in FortiOS version 7.6.2 and below, version 7.4.7 and below, version 7.2.10 and below, 7.0 all versions, 6.4 all versions; FortiPAM version 1.5.0, version 1.4.2 and below, 1.3 all versions, 1.2 all versions, 1.1 all versions, 1.0 all versions and FortiProxy version 7.6.2 and below, version 7.4.3 and below, 7.2 all versions, 7.0 all versions RDP bookmark connection may allow an authenticated user to execute unauthorized code via crafted requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-57740"
+    },
+    {
       "id": "CVE-2026-55841",
       "platform": "Fortinet",
       "title": "FortiGate Vulnerability (CVE-2026-55841)",
@@ -7323,6 +7623,102 @@
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-149392"
     },
     {
+      "id": "CVE-2021-20027",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2021-20027)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2021-06-14",
+      "cisaKev": false,
+      "description": "A buffer overflow vulnerability in SonicOS allows a remote attacker to cause a Denial of Service (DoS) by sending a specially crafted request. This vulnerability affects SonicOS Gen5, Gen6, Gen7 platforms, and SonicOSv virtual firewalls.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20027"
+    },
+    {
+      "id": "CVE-2022-22278",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2022-22278)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2022-04-27",
+      "cisaKev": false,
+      "description": "A vulnerability in SonicOS CFS (Content filtering service) returns a large 403 forbidden HTTP response message to the source address when users try to access prohibited resource this allows an attacker to cause HTTP Denial of Service (DoS) attack",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2022-22278"
+    },
+    {
+      "id": "CVE-2023-0656",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2023-0656)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-03-02",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow vulnerability in the SonicOS allows a remote unauthenticated attacker to cause Denial of Service (DoS), which could cause an impacted firewall to crash.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-0656"
+    },
+    {
+      "id": "CVE-2023-41713",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2023-41713)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2023-10-17",
+      "cisaKev": false,
+      "description": "SonicOS Use of Hard-coded Password vulnerability in the 'dynHandleBuyToolbar' demo function.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2023-41713"
+    },
+    {
+      "id": "CVE-2024-29012",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2024-29012)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-06-20",
+      "cisaKev": false,
+      "description": "Stack-based buffer overflow vulnerability in the SonicOS HTTP server allows an authenticated remote attacker to cause Denial of Service (DoS) via sscanf function.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-29012"
+    },
+    {
+      "id": "CVE-2024-40764",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2024-40764)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2024-07-18",
+      "cisaKev": false,
+      "description": "Heap-based buffer overflow vulnerability in the SonicOS IPSec VPN allows an unauthenticated remote attacker to cause Denial of Service (DoS).",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-40764"
+    },
+    {
+      "id": "CVE-2025-40601",
+      "platform": "SonicWall",
+      "title": "SonicOS Vulnerability (CVE-2025-40601)",
+      "score": 7.5,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-11-20",
+      "cisaKev": false,
+      "description": "A Stack-based buffer overflow vulnerability in the SonicOS SSLVPN service allows a remote unauthenticated attacker to cause Denial of Service (DoS), which could cause an impacted firewall to crash.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-40601"
+    },
+    {
+      "id": "CVE-2020-9290",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2020-9290)",
+      "score": 7.3,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2020-03-15",
+      "cisaKev": false,
+      "description": "A untrusted search path vulnerability in Fortinet  may allow attacker to execute unauthorized code or commands via network exploitable",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2020-9290"
+    },
+    {
       "id": "CVE-2021-20022",
       "platform": "SonicWall",
       "title": "SonicWall Vulnerability (CVE-2021-20022)",
@@ -7333,6 +7729,42 @@
       "cisaKev": true,
       "description": "SonicWall Email Security version 10.0.9.x contains a vulnerability that allows a post-authenticated attacker to upload an arbitrary file to the remote host.",
       "source": "https://nvd.nist.gov/vuln/detail/CVE-2021-20022"
+    },
+    {
+      "id": "CVE-2025-47856",
+      "platform": "Fortinet",
+      "title": "Fortinet Vulnerability (CVE-2025-47856)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-10-14",
+      "cisaKev": false,
+      "description": "Two improper neutralization of special elements used in an OS command ('OS Command Injection') vulnerabilities [CWE-78] in Fortinet FortiVoice version 7.2.0, 7.0.0 through 7.0.6 and before 6.4.10 allows a privileged attacker to execute arbitrary code or commands via crafted HTTP/HTTPS or CLI requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-47856"
+    },
+    {
+      "id": "CVE-2024-50571",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2024-50571)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-10-14",
+      "cisaKev": false,
+      "description": "A heap-based buffer overflow vulnerability in Fortinet FortiAnalyzer 7.6.0 through 7.6.2, FortiAnalyzer 7.4.0 through 7.4.5, FortiAnalyzer 7.2.0 through 7.2.9, FortiAnalyzer 7.0.0 through 7.0.13, FortiAnalyzer 6.4 all versions, FortiAnalyzer 6.2 all versions, FortiAnalyzer 6.0 all versions, FortiAnalyzer Cloud 7.4.1 through 7.4.5, FortiAnalyzer Cloud 7.2.1 through 7.2.9, FortiAnalyzer Cloud 7.0.1 through 7.0.13, FortiAnalyzer Cloud 6.4 all versions, FortiManager 7.6.0 through 7.6.1, FortiManager 7.4.0 through 7.4.5, FortiManager 7.2.0 through 7.2.9, FortiManager 7.0.0 through 7.0.13, FortiManager 6.4 all versions, FortiManager 6.2 all versions, FortiManager 6.0 all versions, FortiManager Cloud 7.6.2, FortiManager Cloud 7.4.1 through 7.4.5, FortiManager Cloud 7.2.1 through 7.2.9, FortiManager Cloud 7.0.1 through 7.0.13, FortiManager Cloud 6.4 all versions, FortiOS 7.6.0 through 7.6.2, FortiOS 7.4.0 through 7.4.6, FortiOS 7.2.0 through 7.2.10, FortiOS 7.0.0 through 7.0.16, FortiOS 6.4.0 through 6.4.15, FortiOS 6.2 all versions, FortiProxy 7.6.0 through 7.6.1, FortiProxy 7.4.0 through 7.4.7, FortiProxy 7.2.0 through 7.2.12, FortiProxy 7.0.0 through 7.0.19, FortiProxy 2.0 all versions, FortiProxy 01.02 all versions, FortiProxy 1.2 all versions, FortiProxy 01.01 all versions, FortiProxy 1.1 all versions, FortiProxy 01.00 all versions allows attacker to execute unauthorized code or commands via specifically crafted requests.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2024-50571"
+    },
+    {
+      "id": "CVE-2025-53744",
+      "platform": "Fortinet",
+      "title": "FortiOS Vulnerability (CVE-2025-53744)",
+      "score": 7.2,
+      "severity": "HIGH",
+      "vector": "NETWORK",
+      "published": "2025-08-12",
+      "cisaKev": false,
+      "description": "An incorrect privilege assignment vulnerability [CWE-266] in FortiOS Security Fabric version 7.6.0 through 7.6.2, 7.4.0 through 7.4.7, 7.2 all versions, 7.0 all versions, 6.4 all versions, may allow a remote authenticated attacker with high privileges to escalate their privileges to super-admin via registering the device to a malicious FortiManager.",
+      "source": "https://nvd.nist.gov/vuln/detail/CVE-2025-53744"
     },
     {
       "id": "CVE-2026-4112",
